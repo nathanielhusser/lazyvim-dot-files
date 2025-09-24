@@ -12,12 +12,12 @@ return {
     }
 
     -- enable after a short-safe schedule since split is safer but still avoid startup churn
-    vim.schedule(function()
-      local ok, api = pcall(require, "neominimap.api")
-      if ok and type(api.enable) == "function" then
-        pcall(api.enable)
-      end
-    end)
+    --    vim.schedule(function()
+    --      local ok, api = pcall(require, "neominimap.api")
+    --      if ok and type(api.enable) == "function" then
+    --        pcall(api.enable)
+    --      end
+    --    end)
   end,
 
   keys = {
