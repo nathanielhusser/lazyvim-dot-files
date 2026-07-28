@@ -7,5 +7,6 @@ return {
       codewindow.apply_default_keybinds()
     end,
     event = "VeryLazy",
+    enabled = false,
   },
 }
